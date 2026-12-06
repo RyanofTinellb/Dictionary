@@ -5530,7 +5530,7 @@ entries:
               - <h4|subheading>See Also</h4|subheading>
               - <list-block><template>Periodic Table</template>
               - <poslink@x-tlb-hl>Other Substances</poslink@x-tlb-hl></list-block>
-              - <wordlist><block><link@x-tlb-hl>saxita.lara</link@x-tlb-hl> <tinellbian@x-tlb-hl>さしたわら</tinellbian@x-tlb-hl> <gloss>dihydrogen oxide</gloss></block>
+              - <wordlist><block><link@x-tlb-hl>saxita lara</link@x-tlb-hl> <tinellbian@x-tlb-hl>さしたわら</tinellbian@x-tlb-hl> <gloss>dihydrogen oxide</gloss></block>
               - <block><link@x-tlb-hl>xudi</link@x-tlb-hl> <tinellbian@x-tlb-hl>ずで</tinellbian@x-tlb-hl> <gloss>flow of water</gloss></block>
               - <block><link@x-tlb-hl>’u’a</link@x-tlb-hl> <tinellbian@x-tlb-hl>うあ</tinellbian@x-tlb-hl> <gloss>wood</gloss>
               - <link@x-tlb-hl>xuhha</link@x-tlb-hl> <tinellbian@x-tlb-hl>ずっは</tinellbian@x-tlb-hl> <gloss>fire</gloss>
@@ -6105,7 +6105,7 @@ entries:
               - <h4|subheading>Etymology</h4|subheading>
               - <link@x-tlb-hl>daxu</link@x-tlb-hl> <tinellbian@x-tlb-hl>だず</tinellbian@x-tlb-hl> <gloss>rear</gloss> + <link@x-tlb-hl>ni</link@x-tlb-hl> <tinellbian@x-tlb-hl>に</tinellbian@x-tlb-hl> <gloss>at</gloss>
               - <h4|subheading>Derived Terms</h4|subheading>
-              - <wordlist><link@x-tlb-hl>daxunikifigi.qasa</link@x-tlb-hl> <tinellbian@x-tlb-hl>だずにきべぎ げさ</tinellbian@x-tlb-hl> <gloss>coelacanth</gloss></wordlist>
+              - <wordlist><link@x-tlb-hl>daxunikifigi qasa</link@x-tlb-hl> <tinellbian@x-tlb-hl>だずにきべぎ げさ</tinellbian@x-tlb-hl> <gloss>coelacanth</gloss></wordlist>
               - <h4|subheading>See Also</h4|subheading>
               - <list-block><poslink@x-tlb-hl>Parts of the Body</poslink@x-tlb-hl></list-block>
               title: daxuni - The Tinellbian Languages Dictionary
@@ -7562,7 +7562,7 @@ entries:
               - <definition>egg</definition>
               - <h4|subheading>Derived Terms</h4|subheading>
               - <wordlist><link@x-tlb-hl>millu</link@x-tlb-hl><b>cula</b> <tinellbian@x-tlb-hl>みっをゆわ</tinellbian@x-tlb-hl> <gloss>eggshell brown</gloss>
-              - <link@x-tlb-hl>Xucipura.Cula</link@x-tlb-hl> <tinellbian@x-tlb-hl>ずちぷら ゆわ</tinellbian@x-tlb-hl> <cite><external>The Crackled Egg</external></cite></wordlist>
+              - <link@x-tlb-hl>Xucipura Cula</link@x-tlb-hl> <tinellbian@x-tlb-hl>ずちぷら ゆわ</tinellbian@x-tlb-hl> <cite><external>The Crackled Egg</external></cite></wordlist>
               title: cula - The Tinellbian Languages Dictionary
               position: '1.0'
             cura:
@@ -9473,7 +9473,7 @@ entries:
               - <definition>3; three</definition>
               - <h4|subheading>Derived Terms</h4|subheading>
               - <wordlist><link@x-tlb-hl>kifissiji</link@x-tlb-hl> <tinellbian@x-tlb-hl>きべっせじ</tinellbian@x-tlb-hl> <gloss>triangle</gloss>
-              - <link@x-tlb-hl>daxunikifigi.qasa</link@x-tlb-hl> <tinellbian@x-tlb-hl>だずにきべやに げさ</tinellbian@x-tlb-hl> <gloss>coelacanth</gloss></wordlist>
+              - <link@x-tlb-hl>daxunikifigi qasa</link@x-tlb-hl> <tinellbian@x-tlb-hl>だずにきべやに げさ</tinellbian@x-tlb-hl> <gloss>coelacanth</gloss></wordlist>
               - <h4|subheading>See Also</h4|subheading>
               - <wordlist>← <link@x-tlb-hl>ra</link@x-tlb-hl> <tinellbian@x-tlb-hl>ら</tinellbian@x-tlb-hl> <gloss>two</gloss>
               - → <link@x-tlb-hl>nuru</link@x-tlb-hl> <tinellbian@x-tlb-hl>ぬる</tinellbian@x-tlb-hl> <gloss>four</gloss>
@@ -13170,7 +13170,7 @@ entries:
               - <h4|subheading>Derived Terms</h4|subheading>
               - <wordlist><link@x-tlb-hl>musaqapi</link@x-tlb-hl> <tinellbian@x-tlb-hl>むさげぴ</tinellbian@x-tlb-hl> <gloss>week</gloss></wordlist>
               - <h4|subheading>Derived Terms</h4|subheading>
-              - <wordlist><transliteration@x-tlb-hl><link@x-tlb-hl>xiku.racaxa.laru.ru.qapi</link@x-tlb-hl></transliteration@x-tlb-hl> <tinellbian@x-tlb-hl>しくらやざわるるげぴ</tinellbian@x-tlb-hl> <gloss>method for doing something</gloss></wordlist><h4|subheading>See Also</h4|subheading>
+              - <wordlist><transliteration@x-tlb-hl><link@x-tlb-hl>xiku racaxa laru ru qapi</link@x-tlb-hl></transliteration@x-tlb-hl> <tinellbian@x-tlb-hl>しくらやざわるるげぴ</tinellbian@x-tlb-hl> <gloss>method for doing something</gloss></wordlist><h4|subheading>See Also</h4|subheading>
               - <wordlist><link@x-tlb-hl>batu</link@x-tlb-hl> <tinellbian@x-tlb-hl>ばと</tinellbian@x-tlb-hl> <gloss>collection</gloss></wordlist>
               title: qapi - The Tinellbian Languages Dictionary
             qapura:
@@ -13333,7 +13333,7 @@ entries:
               - <h3|part-of-speech><poslink@x-tlb-hl>animate</poslink@x-tlb-hl> <poslink@x-tlb-hl>noun</poslink@x-tlb-hl><hidden> animal</hidden></h3|part-of-speech>
               - <definition>fish</definition>
               - <h4|subheading>Derived Terms</h4|subheading>
-              - <wordlist><link@x-tlb-hl>daxunikifigi.qasa</link@x-tlb-hl> <tinellbian@x-tlb-hl>だずにきべぎ げさ</tinellbian@x-tlb-hl> <gloss>coelacanth</gloss></wordlist>
+              - <wordlist><link@x-tlb-hl>daxunikifigi qasa</link@x-tlb-hl> <tinellbian@x-tlb-hl>だずにきべぎ げさ</tinellbian@x-tlb-hl> <gloss>coelacanth</gloss></wordlist>
               - <h4|subheading>See Also</h4|subheading>
               - <list-block><poslink@x-tlb-hl>List of Animals</poslink@x-tlb-hl></list-block>
               title: qasa - The Tinellbian Languages Dictionary
@@ -13751,7 +13751,7 @@ entries:
               - <definition>hydrogen</definition>
               - <h4|subheading>Derived Terms</h4|subheading>
               - <wordlist><link@x-tlb-hl>lara</link@x-tlb-hl> <tinellbian@x-tlb-hl>わら</tinellbian@x-tlb-hl> <gloss>hydrogen</gloss>
-              - <link@x-tlb-hl>saxita.lara</link@x-tlb-hl> <tinellbian@x-tlb-hl>さしたわる</tinellbian@x-tlb-hl> <gloss>dihydrogen monoxide</gloss>
+              - <link@x-tlb-hl>saxita lara</link@x-tlb-hl> <tinellbian@x-tlb-hl>さしたわる</tinellbian@x-tlb-hl> <gloss>dihydrogen monoxide</gloss>
               - <link@x-tlb-hl>xusahaki</link@x-tlb-hl> <b>la</b><link@x-tlb-hl>sakifi</link@x-tlb-hl> <tinellbian@x-tlb-hl>ずさはきわさきべ</tinellbian@x-tlb-hl> <gloss>octane</gloss></wordlist>
               - <h4|subheading>See Also</h4|subheading>
               - <list-block><template>Periodic Table</template>
@@ -14059,8 +14059,8 @@ entries:
               - <list-block><poslink@x-tlb-hl>Parts of the Body</poslink@x-tlb-hl></list-block>
               title: lalu - The Tinellbian Languages Dictionary
             lara:
-              date: '2025-01-20'
-              position: '60.14'
+              date: '2026-12-06'
+              position: '16.7'
               text:
               - <h1|headword>lara</h1|headword>
               - <h2|language>High Lulani</h2|language>
@@ -14077,7 +14077,7 @@ entries:
               - <h4|subheading>See Also</h4|subheading>
               - <list-block><template>Periodic Table</template>
               - <poslink@x-tlb-hl>Other Substances</poslink@x-tlb-hl></list-block>
-              - <wordlist><link@x-tlb-hl>saxita.lara</link@x-tlb-hl> <gloss>water</gloss></wordlist>
+              - <wordlist><link@x-tlb-hl>saxita lara</link@x-tlb-hl> <gloss>water</gloss></wordlist>
               title: lara - The Tinellbian Languages Dictionary
             laru:
               date: '2025-10-26'
@@ -16717,7 +16717,7 @@ entries:
               - <h3|part-of-speech><poslink@x-tlb-hl>inanimate</poslink@x-tlb-hl> <poslink@x-tlb-hl>mass</poslink@x-tlb-hl> <poslink@x-tlb-hl>noun</poslink@x-tlb-hl><hidden> element</hidden></h3|part-of-speech>
               - <definition>oxygen</definition>
               - <h4|subheading>Derived Terms</h4|subheading>
-              - <wordlist><link@x-tlb-hl>saxita.lara</link@x-tlb-hl> <tinellbian@x-tlb-hl>さしたわら</tinellbian@x-tlb-hl> <gloss>water</gloss></wordlist>
+              - <wordlist><link@x-tlb-hl>saxita lara</link@x-tlb-hl> <tinellbian@x-tlb-hl>さしたわら</tinellbian@x-tlb-hl> <gloss>water</gloss></wordlist>
               - <h4|subheading>See Also</h4|subheading>
               - <list-block><template>Periodic Table</template>
               - <poslink@x-tlb-hl>Other Substances</poslink@x-tlb-hl></list-block>

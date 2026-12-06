@@ -5,19 +5,10 @@ assets:
 entries:
 - - The Tinellbian Languages Dictionary
   - lex
-  - duku
+  - lara
 - - The Tinellbian Languages Dictionary
   - lex
-  - cula
-- - The Tinellbian Languages Dictionary
-  - lex
-  - $caëmi
-- - The Tinellbian Languages Dictionary
-  - lex
-  - pacadu
-- - The Tinellbian Languages Dictionary
-  - lex
-  - hamitirita
+  - saxita.lara
 files: c:\users\ryan\tinellbianlanguages\!smeagol\files.yml
 imes:
   autocorrect: c:\users\ryan\tinellbianlanguages\dictionary\data\assets\autocorrect.ime
